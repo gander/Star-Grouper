@@ -93,6 +93,7 @@ The webpack configuration includes fallbacks for Node.js modules and external de
 
 Preferred communication style: Simple, everyday language.
 Project language: Polish (Polish requirements, English implementation)
+Project Author: Adam Gąsowski (copyright holder)
 
 ## Key Features Implemented
 

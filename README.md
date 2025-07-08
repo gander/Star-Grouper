@@ -145,9 +145,15 @@ Aplikacja tworzy szczegółowe logi w folderze `logs/`:
 - GitHub pozwala na maksymalnie 32 grupy
 - Aplikacja wykorzysta grupy zapasowe jeśli osiągnie limit w kategorii
 
+## Autor
+
+**Adam Gąsowski** - Twórca i główny developer
+
 ## Licencja
 
 Ten projekt jest udostępniony na licencji MIT. Zobacz plik [LICENSE](LICENSE) dla szczegółów.
+
+Copyright (c) 2025 Adam Gąsowski
 
 ## Wsparcie
 

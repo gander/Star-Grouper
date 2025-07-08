@@ -1,0 +1,44 @@
+{
+  "name": "github-star-organizer",
+  "version": "1.0.0",
+  "description": "Automatyczna aplikacja CLI do organizacji gwiazdek GitHub przy użyciu sztucznej inteligencji OpenAI",
+  "main": "app.js",
+  "bin": {
+    "github-star-organizer": "./app.js"
+  },
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "github",
+    "stars",
+    "organization",
+    "cli",
+    "openai",
+    "automation",
+    "nodejs"
+  ],
+  "author": "Adam Gąsowski",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamgasowski/github-star-organizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adamgasowski/github-star-organizer/issues"
+  },
+  "homepage": "https://github.com/adamgasowski/github-star-organizer#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "preferGlobal": true,
+  "os": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ]
+}

@@ -78,10 +78,12 @@ Jeśli wprowadzimy zmiany w tej polityce prywatności, zaktualizujemy datę "ost
 
 ## Kontakt
 
+**Autor**: Adam Gąsowski
+
 Ta aplikacja jest projektem open source. W sprawach dotyczących prywatności możesz:
 - Przejrzeć kod źródłowy
 - Zgłosić problem przez system issue trackera
-- Skontaktować się z maintainerami
+- Skontaktować się z autorem
 
 ## Zewnętrzne polityki
 
