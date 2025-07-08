@@ -21,4 +21,4 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "npm install && npm run build && node dist/app.js --help"
+args = "npx webpack --config webpack.config.js && node dist/app.js --help"

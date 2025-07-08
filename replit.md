@@ -122,8 +122,17 @@ The application is fully built and ready for deployment. The dist/app.js file co
 3. Run: `node dist/app.js` (normal mode) or `node dist/app.js --dry-run` (test mode)
 4. Add to crontab for regular execution
 
+## Documentation Files
+
+✓ **README.md** - Comprehensive project documentation in Polish with installation and usage instructions
+✓ **LICENSE** - MIT License for open source distribution
+✓ **PRIVACY.md** - Privacy policy explaining data handling and user rights
+✓ **dist/package.json** - Proper package metadata for the built application
+✓ **dist/.env.example** - Environment configuration template
+
 ## Changelog
 
 - July 08, 2025: Initial project setup and full implementation completed
 - July 08, 2025: Application successfully built and dist folder generated with webpack
-- July 08, 2025: Ready for production use with API keys configuration
+- July 08, 2025: Complete documentation suite created (README, LICENSE, PRIVACY, package.json)
+- July 08, 2025: Ready for production use and distribution
